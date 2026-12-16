@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 3 - Positioning and Float</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0 20px 20px;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #2c3e50;
+      color: white;
+      padding: 12px 20px;
+      box-sizing: border-box;
+      z-index: 1;
+    }
+    .spacer { height: 70px; }
+
+    .static-box {
+      position: static;
+      background: #dbeafe;
+      border: 1px solid #3b82f6;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    .relative-box {
+      position: relative;
+      top: 15px;
+      left: 40px;
+      background: #fde68a;
+      border: 1px solid #f59e0b;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+  
+    .float-img {
+      float: right;
+      margin: 0 15px 10px 0;
+      width: 150px;
+      border-radius: 6px;
+    }
+
+    .container {
+      position: relative;
+      min-height: 180px;
+      margin-top: 20px;
+      border: 1px solid #ccc;
+    }
+    .sidebar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 150px;
+      background: #e0f2fe;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+    .content {
+      margin-left: 160px;
+      padding: 10px;
+      background: #f9f9f9;
+    }
+
+
+    .sticky-note {
+      position: sticky;
+      top: 60px;
+      background: #ffe4e6;
+      padding: 8px;
+      border: 1px dashed #f43f5e;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Fixed Header - stays at the top while scrolling</header>
+  <div class="spacer"></div>
+
+  <h1>Positioning and Float</h1>
+
+  <h2>1. static vs relative</h2>
+  <div class="static-box">position: static (normal flow)</div>
+  <div class="relative-box">position: relative (shifted 15px down, 40px right)</div>
+
+  <h2>2. Float</h2>
+  <img class="float-img" src="images/img.avif" alt="Floated image">
+  <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+    Est, beatae atque repellat, cupiditate blanditiis maxime fugi
+    t reiciendis modi dolore voluptates quos, sit repudiandae provident 
+    ullam ipsum praesentium impedit? Corporis, illum!
+    Blanditiis eius voluptatibus officia molestiae voluptate minus 
+    ratione ab non officiis maiores doloremque vel, similique commodi 
+    eveniet porro, ipsa cupiditate autem rem voluptatum nostrum quaerat.
+    Placeat tempore minima itaque earum?
+    
+      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+    Est, beatae atque repellat, cupiditate blanditiis maxime fugi
+    t reiciendis modi dolore voluptates quos, sit repudiandae provident 
+    ullam ipsum praesentium impedit? Corporis, illum!
+    Blanditiis eius voluptatibus officia molestiae voluptate minus 
+    ratione ab non officiis maiores doloremque vel, similique commodi 
+    eveniet porro, ipsa cupiditate autem rem voluptatum nostrum quaerat.
+    Placeat tempore minima itaque earum?
+
+      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+    Est, beatae atque repellat, cupiditate blanditiis maxime fugi
+    t reiciendis modi dolore voluptates quos, sit repudiandae provident 
+    ullam ipsum praesentium impedit? Corporis, illum!
+    Blanditiis eius voluptatibus officia molestiae voluptate minus 
+    ratione ab non officiis maiores doloremque vel, similique commodi 
+    eveniet porro, ipsa cupiditate autem rem voluptatum nostrum quaerat.
+    Placeat tempore minima itaque earum?
+  </p>
+
+
+  <h2>3. Absolute sidebar + fluid content</h2>
+  <div class="container">
+    <div class="sidebar">Sidebar<br>(position: absolute)</div>
+    <div class="content">
+      Fluid content area. It uses margin-left so it starts after the sidebar
+      and grows with the window width.
+    </div>
+  </div>
+
+  <div class="sticky-note">4. position: sticky element</div>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero facilis est sapiente ipsa. Magnam amet corporis, qui aut vitae excepturi debitis quia labore repellat sit quam, omnis aliquam adipisci sint!
+  Ex hic inventore enim natus alias, temporibus quam explicabo ipsa nulla recusandae vitae porro odit eius sint, placeat nemo dolorum quia, quae perferendis? Nulla nesciunt deserunt rem, incidunt excepturi voluptatibus!
+  Officia dolores iste laudantium blanditiis aliquid doloremque facere repellat at qui temporibus, iusto deserunt? Modi quas corporis adipisci at ipsa quibusdam iusto commodi consequatur saepe eveniet. Maxime quisquam perspiciatis distinctio.
+  Ipsam modi alias, doloremque, dicta nisi architecto dignissimos excepturi ratione molestias doloribus, ex est iste dolorum officia a dolores minus. Doloribus pariatur voluptates rem officiis, culpa repellat eius hic quidem.
+  Adipisci alias repellat enim, eius iure culpa vitae quisquam neque numquam id ipsam? Quo error vitae, sapiente, dolorum labore, harum non doloribus modi delectus molestiae omnis numquam inventore commodi illo?
+  Veniam aliquam fuga excepturi ipsam, officia sit reiciendis consectetur facere quibusdam expedita, soluta exercitationem provident? Temporibus ut nostrum odit sunt, molestiae expedita nihil ipsa quos consectetur saepe neque beatae totam!
+  Nesciunt excepturi quod maxime ullam ea, exercitationem cum soluta accusamus accusantium alias deleniti culpa dignissimos minima corrupti dolore deserunt distinctio temporibus repellendus provident similique harum quae! Cumque ex aliquid architecto.
+  Temporibus dicta dignissimos molestias facilis alias. Nemo qui, quaerat ducimus excepturi repellendus unde dolorum quos sint pariatur ad et modi! Doloremque, enim maiores quaerat nam quam repellat mollitia animi voluptatibus.
+  Consequatur ducimus ab velit itaque! Incidunt dignissimos consequatur optio corporis quidem asperiores, eaque ipsam eos. Ad necessitatibus, cumque ipsa maiores, qui cupiditate quis at, voluptatibus id tempore architecto iure voluptatem.
+  Eos deleniti natus maiores doloribus minus cumque aspernatur sit inventore aliquam reprehenderit, voluptate dolorum asperiores optio laudantium voluptatum porro alias excepturi a ad cupiditate voluptatibus modi architecto quasi ullam. Officiis.
+  Deleniti amet distinctio numquam porro quaerat. Aspernatur, nulla voluptatem facere doloremque saepe temporibus, est maiores, dolore corrupti libero distinctio quia nesciunt. Molestias laboriosam sint cum dolores ratione sit, non aut?
+  Cupiditate aperiam commodi quaerat quod vero ipsa sit iusto dolore ea culpa dolorem vitae corporis, sapiente atque nesciunt labore in necessitatibus, voluptatum hic qui odio est numquam. Ullam, eum ab.
+  Illum quam consequuntur excepturi optio recusandae dignissimos sed sequi laboriosam incidunt eligendi corporis minima porro quas nemo, nisi, nesciunt earum amet, maiores est voluptatibus non sapiente. Sunt repellendus omnis non?
+  Molestias, quos debitis. Quia eius cupiditate rem iste, aspernatur incidunt soluta magni deserunt architecto autem culpa? Aspernatur velit molestiae sequi minima iure tempora laborum, nulla obcaecati facere voluptatibus optio reiciendis.
+  At dolore vero dolores magni pariatur iure quidem! Inventore dolorem beatae nam deleniti, voluptatum eius veniam? Similique adipisci cum vitae quae, provident inventore excepturi vel dignissimos nam consectetur architecto. Debitis.
+  Vitae facilis quae saepe hic recusandae perspiciatis reprehenderit mollitia ea, est molestias fugit, similique commodi voluptatibus consectetur deserunt odit minus iste? Laudantium ratione maiores tempora aliquam porro error minima aliquid.
+  Totam est in dolorum! Pariatur perferendis laudantium incidunt exercitationem, velit quidem nulla reiciendis maxime quis modi delectus praesentium voluptatem hic nam accusamus doloribus, necessitatibus blanditiis quasi atque veniam eum asperiores.
+  Fugit beatae eos distinctio corporis quia consequatur. Temporibus aut numquam nobis! Eum ducimus dignissimos velit eos placeat animi eveniet id repellat, non quo voluptate ratione ipsum minima consectetur debitis cupiditate.
+  Quisquam, minima non consectetur culpa sint asperiores vitae consequatur repudiandae ea sit tenetur minus, commodi aperiam cumque rem voluptates? Amet commodi totam, ut ipsam natus perferendis dolorum. Nobis, quos illum?
+  Perferendis corrupti soluta praesentium sequi dolor aliquid sapiente cupiditate sit rerum, odio quis numquam culpa eum similique at consequatur debitis ullam. Nulla molestiae cum nobis fugiat sapiente ducimus placeat assumenda.</p>
+
+
+</body>
+</html>
