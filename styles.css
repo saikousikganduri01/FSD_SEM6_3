@@ -1,0 +1,11 @@
+
+p {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.9;
+}
+
+img {
+  border: 3px solid #999;
+  border-radius: 8px;
+  margin-top: 10px;
+}
