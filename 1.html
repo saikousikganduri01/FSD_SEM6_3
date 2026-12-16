@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 1 - CSS Selectors</title>
+  <style>
+
+    p::first-letter {
+      font-size:1.5em;
+      font-weight:bold;
+      color: red;
+    }
+    p {
+      color: #2c3e50;
+    }
+
+    #DIV-ID {
+      background-color: #ffffff;
+      border: 2px solid #4a90e2;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .Sub {
+      color: orange;
+      font-weight: bold;
+    }
+    .FF {
+      color: green;
+      font-style: italic;
+      font-weight: bold;
+    }
+    a[href*="https"] {
+      color: #fa580c;
+      text-decoration:dashed;
+    }
+
+    a:hover {
+      background-color: rgb(0, 0, 0);
+    }
+    
+    li:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    h2::before {
+      content: "👌";
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Selectors</h1>
+
+  <p>This paragraph is styled with an element selector. Its first letter is enlarged.</p>
+
+  <div id="DIV-ID">
+    <h2>Unique ID Box</h2>
+    <p>This box is styled with the ID selector.</p>
+  </div>
+
+  <h2>Class Selector List</h2>
+  <ul>
+    <li class="Sub">NLP</li>
+    <li class="FF">Natural Language Processing</li>
+    <li class="Sub">FSD</li>
+    <li class="FF">Full Stack Development</li>
+  </ul>
+
+  <h2>Links</h2>
+  <p>
+    <a href="https://example.com">External link (http)</a> |
+    <a href="https://google.com">Google</a>
+  </p>
+
+</body>
+</html>
