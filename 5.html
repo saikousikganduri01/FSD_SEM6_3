@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 5 - Transitions and Animations</title>
+  <style>
+    .btn {
+      background-color: black;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .btn:hover {
+      background-color: white;
+      color: black;
+    }
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    .spinner {
+      width: 80px;
+      height: 80px;
+      margin-top: 40px;
+      background: red;
+      border-radius: 12px;
+      animation: rotate 2s linear infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Transitions and Animations</h1>
+
+  <h2>1. Hover transition</h2>
+  <button class="btn">Hover Me</button>
+
+  <h2>2. Infinite rotation animation</h2>
+  <div class="spinner"></div>
+
+</body>
+</html>
