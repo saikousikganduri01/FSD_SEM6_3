@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 2 - Box Model</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .box {
+      border: 3px solid;
+      padding: 20px;
+      margin: 10px;
+      width: 180px;
+      background-color: #fafafa;
+    }
+    .red    { border-color: red; }
+    .green  { border-color: green; }
+    .blue   { border-color: blue; }
+
+    .side-by-side .box{
+      display: inline-block;
+    }
+
+    .rounded {
+      border-radius: 20px;
+    }
+
+    .content-box {
+      box-sizing: content-box;
+      width: 200px;
+      padding: 20px;
+      border: 5px solid black;
+      margin-bottom: 10px;
+      background-color: #ffe6e6;
+    }
+    .border-box {
+      box-sizing: border-box;    
+      width: 200px;
+      padding: 20px;
+      border: 5px solid black;
+      margin-bottom: 10px;
+      background-color: #e6ffe6;
+    }
+
+    
+    .inline-demo { display: inline; background: #ffffcc; }
+    .block-demo  { display: block;  background: #ccffff; }
+  </style>
+</head>
+<body>
+
+  <h1>The CSS Box Model</h1>
+
+  <h2>Exercise 1: Vertically Stacked by default</h2>
+  <div class="box red">Box 1</div>
+  <div class="box green">Box 2</div>
+  <div class="box blue">Box 3</div>
+
+  <h2>Exercise 3: Inline Block. side-by-side</h2>
+  <div class="side-by-side">
+    <div class="box red">Box 1</div>
+    <div class="box green">Box 2</div>
+    <div class="box blue">Box 3</div>
+  </div>
+
+  <h2>4. border-radius (rounded corners)</h2>
+  <div class="box red rounded">Rounded Box</div>
+
+  <h2>5. box-sizing comparison (both width: 200px)</h2>
+  <div class="content-box">content-box (actual width = 200 + padding + border)</div>
+  <div class="border-box">border-box (actual width = 200px total)</div>
+
+  <h2>display values</h2>
+  <span class="inline-demo">inline element</span>
+  <span class="inline-demo">inline element</span>
+  <div class="block-demo">block element</div>
+
+</body>
+</html>
