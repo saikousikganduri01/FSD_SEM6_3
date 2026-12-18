@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 7 - Text and Font Properties</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+    h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 32px;
+      font-weight: 600;
+    }
+    h2 {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      font-weight: normal;
+      font-style: italic;
+    }
+    .centered {
+      text-align: center;
+      text-transform: uppercase;
+    }
+    .strike {
+      text-decoration: line-through;
+    }
+    .underline {
+      text-decoration: underline;
+    }
+
+    .spaced {
+      letter-spacing: 3px;
+      word-spacing: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Text and Font Properties</h1>
+
+  <h2>This heading uses font-style: italic and a serif family</h2>
+
+  <p class="light-text">
+    This paragraph uses the Google Font "Poppins" at a light weight (300)
+    with a normal font size.
+  </p>
+
+  <p class="centered">This paragraph is centered and uppercase.</p>
+
+  <p>
+    <span class="strike">Struck through text</span> and
+    <span class="underline">underlined text</span> demonstrate text-decoration.
+  </p>
+
+  <p class="spaced">This text has wide letter and word spacing.</p>
+
+</body>
+</html>
